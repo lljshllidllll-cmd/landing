@@ -1,7 +1,13 @@
 {
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "generatedAt": "2026-12-16T07:24:40.364Z",
+  "generatedAt": "2026-12-16T22:40:23.098Z",
   "posts": [
+    {
+      "title": "중산동 헬스장 추천, 실제 회원들이 선택한 1986피트니스 중산점",
+      "url": "https://blog.naver.com/1986fitness3/224519061562",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMTYx/MDAxNzk3NDA3MTY3MzAw.7UhKUu9ap5303nnKgIgIZ2BeWUtiLuParV0QY34ReIMg.39I40YiT86WtEgc4pBbDlfBe1Y0fSiMe5Jis4Qxm7zYg.PNG/1986_%C1%DF%BB%EA%B5%BF%C7%EF%BD%BA%C0%E5_%BD%C7%C1%A6%C8%B8%BF%F8%B8%AE%BA%E4_%BD%E6%B3%D7%C0%CF.png?type=s3",
+      "published": "2026-12-16"
+    },
     {
       "title": "중산동 헬스장｜나이가 들수록 종아리 근육이 중요한 이유, 제2의 심장이라고?",
       "url": "https://blog.naver.com/1986fitness3/224518469458",
@@ -19,12 +25,6 @@
       "url": "https://blog.naver.com/1986fitness3/224516623774",
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMTA0/MDAxNzk3MjkzNzk3OTU4.EYciVS_yhORLtAHcgVMdpq45_duQkuyKbZdW9u4-DUIg.cOgSyDyqsMY_SISQYnFiGKCOocBFkTpAq5LWsJHG82wg.PNG/%C1%A6%B8%F1_%BE%F8%B4%C2_%B5%F0%C0%DA%C0%CE_%2829%29.png?type=s3",
       "published": "2026-12-15"
-    },
-    {
-      "title": "중산동 헬스장, 여성 트레이너와 함께하는 개인 PT 회당 4만원",
-      "url": "https://blog.naver.com/1986fitness3/224515995751",
-      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTRfNDkg/MDAxNzk3MjQzMTIxMjgx.oirAlVH2sPuxhPJg3lkTZgQZO7W4j1TIXBNxu-5paVUg.uhpNpZz-4ggw-wjCAIX-Fge1gW33w1ZEJi9zenuKimMg.PNG/%C1%DF%BB%EA%B5%BF_%BF%A9%BC%BA_%C6%AE%B7%B9%C0%CC%B3%CA_PT_%C7%D2%C0%CE.png?type=s3",
-      "published": "2026-12-14"
     }
   ]
 }
